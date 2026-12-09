@@ -1,4 +1,4 @@
-# Spletno iskanje in upravljanje digitalnih informacij [DRAFT]
+# Spletno iskanje in upravljanje digitalnih informacij [DONE]
 
 ## 1. ID UE
 
