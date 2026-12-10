@@ -10,43 +10,42 @@ Kritično vrednotenje spletnih informacij in dezinformacij
 
 ## 3. Opis
 
-Učinkovito spletno iskanje, filtriranje, organizacija ter shranjevanje in priklic digitalnih informacij. Udeleženci spoznajo razliko med spletnim brskalnikom in iskalnikom ter vadijo uporabo zavihkov, spletnih naslovov in povezav. Glede na informacijsko potrebo izberejo ustrezno iskalno orodje, oblikujejo poizvedbo ter iskanje izboljšajo z izbiro ključnih besed, filtri in iskalnimi operatorji. Med rezultati izberejo informacije, ki ustrezajo namenu iskanja. Najdene spletne strani shranijo med zaznamke, prenesejo izbrane vsebine ter jih uredijo tako, da jih lahko pozneje ponovno najdejo in povežejo z izvornimi spletnimi viri.
+Kritična presoja spletnih virov in vsebin, preverjanje trditev ter prepoznavanje napačnih in zavajajočih informacij. Udeleženci razlikujejo med preverljivimi trditvami, mnenji in oglasnimi vsebinami ter spoznajo razliko med nenamerno napačno informacijo in dezinformacijo. Pri presoji upoštevajo avtorstvo, namen objave, datum, kontekst in navedene dokaze. Prepoznavajo senzacionalistične naslove, čustveno nagovarjanje, prikrito oglaševanje in izpuščanje pomembnih informacij. Spoznajo tudi vpliv lastnih pričakovanj, pristranskosti in prilagojenega prikazovanja vsebin na njihovo presojo. Vadijo iskanje prvotnega vira, primerjavo neodvisnih virov in uporabo storitev za preverjanje dejstev. Na podlagi preverjanja oblikujejo utemeljeno presojo in se odločijo, kako ravnati pred nadaljnjo uporabo ali deljenjem informacije.
 
 ## 4. Ključne besede
 
-- spletni brskalnik
-- spletni iskalnik
-- organizacija informacij
+- kritično vrednotenje
+- preverjanje dejstev
+- dezinformacije
 
 ## 5. Ciljna skupina
 
-Odrasli z osnovnim znanjem uporabe računalnika ali pametne naprave, ki želijo učinkoviteje iskati informacije za vsakdanje potrebe, izobraževanje ali delo ter pregledneje shranjevati in ponovno uporabljati najdene vsebine.
+Odrasli z osnovnim znanjem uporabe interneta, ki želijo zanesljiveje presojati spletne novice, objave na družbenih omrežjih in druge digitalne vsebine ter sprejemati bolj utemeljene odločitve pri vsakdanjih, izobraževalnih in delovnih opravilih.
 
 ## 6. Učni izidi
 
-- **I1:** Razlikuje med spletnim brskalnikom in iskalnikom, odpre podani spletni naslov, uporablja povezave in zavihke ter z iskalnikom izvede preprosto iskanje.
-- **I2:** Glede na podano informacijsko potrebo izbere ustrezno iskalno orodje, določi ključne besede in oblikuje poizvedbo ter jo prilagodi glede na dobljene rezultate.
-- **I3:** Za zoženje rezultatov uporabi ustrezne filtre in iskalne operatorje, na primer iskanje natančne besedne zveze, omejitev na izbrano spletno mesto ali vrsto datoteke.
-- **I4:** Med rezultati iskanja razlikuje med bolj in manj relevantnimi zadetki ter izbiro utemelji glede na vsebino, časovno ustreznost in zahteve podane naloge.
-- **I5:** Najdeno spletno stran shrani med zaznamke, prenese izbrano datoteko na določeno mesto ter ponovno odpre shranjeno stran in datoteko.
-- **I6:** Za izbrano temo oblikuje pregledno zbirko najdenih informacij: zaznamke razvrsti v tematske mape, prenesene datoteke smiselno poimenuje in razporedi ter zabeleži naslove izvornih spletnih strani in njihove povezave, da lahko informacije pozneje ponovno najde.
+- **I1:** Na pripravljenih primerih razlikuje med preverljivo trditvijo, mnenjem in oglasno vsebino ter pojasni razliko med nenamerno napačno informacijo in namerno ustvarjeno oziroma razširjeno dezinformacijo.
+- **I2:** Pri podani spletni objavi prepozna vir in vsebino ter z uporabo osnovnih meril preveri avtorstvo oziroma izdajatelja, datum, namen objave in navedene dokaze.
+- **I3:** Na konkretnih primerih prepozna zavajajoče predstavitvene postopke in pojasni, kako lahko čustveno nagovarjanje, lastna pričakovanja in prilagojeno prikazovanje vsebin vplivajo na presojo informacije.
+- **I4:** Preverljivo trditev preveri z iskanjem prvotnega vira oziroma dokazila in primerjavo najmanj dveh med seboj neodvisnih virov ter pojasni, ali njune ugotovitve trditev podpirajo.
+- **I5:** Za podano trditev poišče obstoječe preverjanje pri storitvi za preverjanje dejstev, pregleda uporabljene dokaze in pojasni, ali se preverjanje nanaša na isto trditev in kontekst.
+- **I6:** Na podlagi zbranih dokazov oblikuje utemeljeno presojo trditve, navede morebitne omejitve preverjanja ter izbere ustrezno ravnanje pred njeno nadaljnjo uporabo ali deljenjem.
 
 ## 7. Kompetence
 
 | Učni izid | Klasifikacija | Oznaka kompetence | Naziv kompetence | Raven |
 | --- | --- | --- | --- | --- |
-| I1, I5 | Interni okvir kompetenc | INT-01 | Informacijska, podatkovna in digitalna pismenost | osnovna |
-| I2, I3, I4, I6 | Interni okvir kompetenc | INT-01 | Informacijska, podatkovna in digitalna pismenost | srednja |
-| I1 | DigComp 3.0 | DC3-1.1 | Brskanje, iskanje in filtriranje | osnovna |
-| I2, I3, I4 | DigComp 3.0 | DC3-1.1 | Brskanje, iskanje in filtriranje | srednja |
-| I5 | DigComp 3.0 | DC3-1.3 | Upravljanje | osnovna |
-| I6 | DigComp 3.0 | DC3-1.3 | Upravljanje | srednja |
+| I1, I2 | Interni okvir kompetenc | INT-01 | Informacijska, podatkovna in digitalna pismenost | osnovna |
+| I3, I4, I5, I6 | Interni okvir kompetenc | INT-01 | Informacijska, podatkovna in digitalna pismenost | srednja |
+| I1, I2 | DigComp 3.0 | DC3-1.2 | Vrednotenje | osnovna |
+| I3, I4, I5, I6 | DigComp 3.0 | DC3-1.2 | Vrednotenje | srednja |
 
 ## 8. Metode poučevanja
 
-- **Predavanje:** kratke razlage delovanja brskalnikov in iskalnikov, oblikovanja poizvedb, filtriranja ter načinov shranjevanja informacij s prikazom primerov.
-- **Delavnica:** vodeno iskanje informacij za konkretne naloge, primerjanje rezultatov različnih poizvedb ter urejanje najdenih vsebin.
-- **Samostojno delo:** izvedba iskalne naloge ter priprava pregledne zbirke zaznamkov, datotek in povezav do virov.
+- **Predavanje:** kratke razlage vrst informacij, meril verodostojnosti, pristranskosti in načinov preverjanja s prikazom primerov.
+- **Delavnica:** vodena analiza spletnih objav, preverjanje trditev in primerjava ugotovitev.
+- **Skupinsko delo:** razprava o različnih presojah iste vsebine ter utemeljevanje odločitev z dokazi.
+- **Samostojno delo:** preverjanje izbrane trditve in priprava kratke obrazložitve presoje.
 
 ## 9. Priporočen način izvedbe
 
@@ -55,23 +54,23 @@ Odrasli z osnovnim znanjem uporabe računalnika ali pametne naprave, ki želijo 
 
 ## 10. Potrebno predznanje
 
-Osnovna uporaba računalnika ali pametne naprave: vnos besedila, odpiranje aplikacij ter osnovno odpiranje in shranjevanje datotek.
+Osnovna uporaba spletnega brskalnika in iskalnika: odpiranje spletnih strani, uporaba povezav in zavihkov ter iskanje po ključnih besedah.
 
 ## 11. Priporočeno trajanje
 
-**8 ur skupne obremenitve:** 2 uri predavanj, 4 ure vodenega praktičnega dela, vključno s preverjanjem znanja, in 2 uri samostojnega utrjevanja.
+**8 ur skupne obremenitve:** 2 uri predavanj, 4 ure vodenega praktičnega in skupinskega dela, vključno s preverjanjem znanja, in 2 uri samostojnega utrjevanja.
 
 ## 12. Metode preverjanja znanja
 
-- **Praktična naloga:** udeleženec za podano vsakdanjo ali delovno situacijo poišče informacije in jih uredi za poznejšo uporabo:
-  - **I1:** pojasni razliko med brskalnikom in iskalnikom, odpre podani spletni naslov, sledi povezavi, uporabi dodatni zavihek in izvede preprosto iskanje.
-  - **I2:** opredeli, katero informacijo potrebuje, izbere ustrezno iskalno orodje, oblikuje poizvedbo ter jo na podlagi začetnih rezultatov izboljša.
-  - **I3:** pri iskanju uporabi najmanj en ustrezen filter in en iskalni operator ter pojasni, kako sta vplivala na rezultate.
-  - **I4:** izbere najmanj dva zadetka, ki ustrezata nalogi, ter enega izloči kot manj relevantnega. Izbiro utemelji glede na zahteve naloge.
-  - **I5:** izbrano spletno stran doda med zaznamke, prenese datoteko na določeno mesto ter ponovno odpre zaznamek in preneseno datoteko.
-  - **I6:** zaznamke razvrsti v smiselne tematske mape, prenesene datoteke ustrezno poimenuje in razporedi ter pripravi seznam naslovov in povezav do uporabljenih spletnih virov. Nato v svoji zbirki ponovno najde podano informacijo.
+- **Praktična naloga:** udeleženec analizira pripravljene objave in izvede preverjanje izbrane trditve:
+  - **I1:** pri kratkih primerih označi preverljive trditve, mnenja in oglasne vsebine. Na primerih z opisanim ozadjem pojasni razliko med nenamerno napačno informacijo in dezinformacijo.
+  - **I2:** izpolni kratek pregled vira in objave: navede avtorja oziroma izdajatelja, datum, namen in dokaze ter označi manjkajoče podatke. Na tej podlagi poda začetno presojo verodostojnosti.
+  - **I3:** pri dveh objavah prepozna uporabljene zavajajoče postopke ter pojasni, kako bi na presojo lahko vplivali čustva, lastna pričakovanja ali prilagojen izbor prikazanih vsebin.
+  - **I4:** za podano trditev poišče prvotni vir oziroma dokazilo ter najmanj dva neodvisna vira. Navede povezave, primerja ugotovitve in preveri, ali viri zgolj povzemajo isto izvorno objavo.
+  - **I5:** za primer, ki ga je izvajalec predhodno preveril, poišče ustrezno preverjanje dejstev, povzame njegove dokaze ter preveri ujemanje trditve, časa in konteksta.
+  - **I6:** pripravi kratko končno presojo: navede, ali je trditev podprta, ovržena, zavajajoča zaradi konteksta ali za zdaj nepreverjena. Sklep utemelji z dokazi, navede omejitve in pojasni, ali bi informacijo uporabil, dodatno preveril, delil z ustreznim pojasnilom ali je ne bi delil.
 
-Izid je dosežen, ko udeleženec pravilno izvede vse pripadajoče korake. Pri izidih na osnovni ravni lahko uporablja navodila in po potrebi podporo izvajalca. Pri izidih na srednji ravni samostojno izbere način iskanja oziroma organizacije informacij ter utemelji svoje odločitve; pri tem lahko uporablja pripomočke in dokumentacijo.
+Izid je dosežen, ko udeleženec pravilno izvede pripadajoče korake in svojo presojo utemelji z ustreznimi podatki oziroma dokazi. Pri izidih na osnovni ravni lahko uporablja navodila in podporo izvajalca. Pri izidih na srednji ravni samostojno izbere in uporabi ustrezen postopek preverjanja; pri tem lahko uporablja pripomočke in dokumentacijo.
 
 ## 13. Tip dokazila
 
