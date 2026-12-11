@@ -9,7 +9,7 @@
 | [UE4-datoteke](UE/UE4-datoteke.md) | Upravljanje datotek, map ter lokalno in oblačno shranjevanje [DRAFT] | [Uporaba digitalnih naprav in sistemov ter upravljanje datotek](MODULI/M1-naprave.md) |
 | [UE5-spletno-iskanje](UE/UE5-spletno-iskanje.md) | Spletno iskanje in upravljanje digitalnih informacij [DONE] | [Iskanje, pridobivanje in vrednotenje informacij](MODULI/M2-informacije.md) |
 | [UE6-dezinformacije](UE/UE6-dezinformacije.md) | Kritično vrednotenje spletnih informacij in dezinformacij [DONE] | [Iskanje, pridobivanje in vrednotenje informacij](MODULI/M2-informacije.md) |
-| [UE7-presoja-ui](UE/UE7-presoja-ui.md) | Kritična presoja vsebin, ustvarjenih z umetno inteligenco [DRAFT] | [Iskanje, pridobivanje in vrednotenje informacij](MODULI/M2-informacije.md) |
+| [UE7-presoja-ui](UE/UE7-presoja-ui.md) | Kritična presoja vsebin, ustvarjenih z umetno inteligenco [DONE] | [Iskanje, pridobivanje in vrednotenje informacij](MODULI/M2-informacije.md) |
 | [UE8-drzavljanstvo](UE/UE8-drzavljanstvo.md) | Digitalno državljanstvo in sodelovanje v digitalni družbi [DRAFT] | [Digitalna identiteta, javne storitve in e-poslovanje](MODULI/M3-e-storitve.md) |
 | [UE9-javne-storitve](UE/UE9-javne-storitve.md) | Uporaba digitalnih javnih storitev [DRAFT] | [Digitalna identiteta, javne storitve in e-poslovanje](MODULI/M3-e-storitve.md) |
 | [UE10-e-identiteta](UE/UE10-e-identiteta.md) | Digitalno poslovanje, e-identifikacija in elektronski podpis [DRAFT] | [Digitalna identiteta, javne storitve in e-poslovanje](MODULI/M3-e-storitve.md) |
