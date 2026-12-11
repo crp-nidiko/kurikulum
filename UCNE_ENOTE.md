@@ -6,14 +6,14 @@
 | [UE1-racunalnik](UE/UE1-racunalnik.md) | Osnove uporabe računalnika in operacijskih sistemov [DONE] | [Uporaba digitalnih naprav in sistemov ter upravljanje datotek](MODULI/M1-naprave.md) |
 | [UE2-napredne-naprave](UE/UE2-napredne-naprave.md) | Napredna uporaba digitalnih naprav [DONE] | [Uporaba digitalnih naprav in sistemov ter upravljanje datotek](MODULI/M1-naprave.md) |
 | [UE3-pametni-telefon](UE/UE3-pametni-telefon.md) | Učinkovita uporaba pametnega telefona in mobilnih aplikacij [DONE] | [Uporaba digitalnih naprav in sistemov ter upravljanje datotek](MODULI/M1-naprave.md) |
-| [UE4-datoteke](UE/UE4-datoteke.md) | Upravljanje datotek, map ter lokalno in oblačno shranjevanje [DRAFT] | [Uporaba digitalnih naprav in sistemov ter upravljanje datotek](MODULI/M1-naprave.md) |
+| [UE4-datoteke](UE/UE4-datoteke.md) | Upravljanje datotek, map ter lokalno in oblačno shranjevanje [DONE] | [Uporaba digitalnih naprav in sistemov ter upravljanje datotek](MODULI/M1-naprave.md) |
 | [UE5-spletno-iskanje](UE/UE5-spletno-iskanje.md) | Spletno iskanje in upravljanje digitalnih informacij [DONE] | [Iskanje, pridobivanje in vrednotenje informacij](MODULI/M2-informacije.md) |
 | [UE6-dezinformacije](UE/UE6-dezinformacije.md) | Kritično vrednotenje spletnih informacij in dezinformacij [DONE] | [Iskanje, pridobivanje in vrednotenje informacij](MODULI/M2-informacije.md) |
 | [UE7-presoja-ui](UE/UE7-presoja-ui.md) | Kritična presoja vsebin, ustvarjenih z umetno inteligenco [DONE] | [Iskanje, pridobivanje in vrednotenje informacij](MODULI/M2-informacije.md) |
-| [UE8-drzavljanstvo](UE/UE8-drzavljanstvo.md) | Digitalno državljanstvo in sodelovanje v digitalni družbi [DRAFT] | [Digitalna identiteta, javne storitve in e-poslovanje](MODULI/M3-e-storitve.md) |
-| [UE9-javne-storitve](UE/UE9-javne-storitve.md) | Uporaba digitalnih javnih storitev [DRAFT] | [Digitalna identiteta, javne storitve in e-poslovanje](MODULI/M3-e-storitve.md) |
-| [UE10-e-identiteta](UE/UE10-e-identiteta.md) | Digitalno poslovanje, e-identifikacija in elektronski podpis [DRAFT] | [Digitalna identiteta, javne storitve in e-poslovanje](MODULI/M3-e-storitve.md) |
-| [UE11-spletni-nakupi](UE/UE11-spletni-nakupi.md) | Varno spletno nakupovanje, digitalna plačila in upravljanje naročnin [DRAFT] | [Digitalna identiteta, javne storitve in e-poslovanje](MODULI/M3-e-storitve.md) |
+| [UE8-drzavljanstvo](UE/UE8-drzavljanstvo.md) | Digitalno državljanstvo in sodelovanje v digitalni družbi [DONE] | [Digitalna identiteta, javne storitve in e-poslovanje](MODULI/M3-e-storitve.md) |
+| [UE9-javne-storitve](UE/UE9-javne-storitve.md) | Uporaba digitalnih javnih storitev [DONE] | [Digitalna identiteta, javne storitve in e-poslovanje](MODULI/M3-e-storitve.md) |
+| [UE10-e-identiteta](UE/UE10-e-identiteta.md) | Digitalno poslovanje, e-identifikacija in elektronski podpis [DONE] | [Digitalna identiteta, javne storitve in e-poslovanje](MODULI/M3-e-storitve.md) |
+| [UE11-spletni-nakupi](UE/UE11-spletni-nakupi.md) | Varno spletno nakupovanje, digitalna plačila in upravljanje naročnin [DONE] | [Digitalna identiteta, javne storitve in e-poslovanje](MODULI/M3-e-storitve.md) |
 | [UE12-e-posta](UE/UE12-e-posta.md) | Poslovno komuniciranje z e-pošto in neposrednimi sporočili [DRAFT] | [Orodja za digitalno sporazumevanje in spletne sestanke](MODULI/M4-sporazumevanje.md) |
 | [UE13-spletni-sestanki](UE/UE13-spletni-sestanki.md) | Načrtovanje in vodenje spletnih sestankov ter videokonferenc [DRAFT] | [Orodja za digitalno sporazumevanje in spletne sestanke](MODULI/M4-sporazumevanje.md) |
 | [UE14-oblacno-delo](UE/UE14-oblacno-delo.md) | Osnove uporabe oblačnih storitev in skupnega dela [DRAFT] | [Sodelovalno delo in skupna raba vsebin](MODULI/M5-sodelovanje.md) |

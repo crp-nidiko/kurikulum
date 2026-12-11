@@ -64,7 +64,7 @@ Osnovna uporaba spletnega brskalnika in iskalnika ter osnovno preverjanje spletn
 - **Praktična naloga:** udeleženec analizira pripravljene vsebine UI in dokumentira svojo presojo:
   - **I1:** preveri najmanj dve trditvi in dve referenci iz odgovora UI. Navede, ali vira obstajata, ali podpirata pripisani trditvi ter kaj kažejo neodvisni viri. Ugotovljene napake ali neutemeljene navedbe pojasni z dokazi.
   - **I2:** v pripravljenih odgovorih prepozna primer pristranskosti ali posploševanja in primer pomembnega izpusta. Pojasni, kako bi lahko vplivala na razumevanje vsebine ali odločitev uporabnika.
-  - **I3:** pri pripravljenih primerih slike, zvoka in videa pregleda podatke o objavitelju, razpoložljiva pojasnila o nastanku in kontekst objave. Utemelji sklep o morebitni uporabi UI ter navede omejitve presoje. Vizualnega vtisa ali rezultata avtomatiziranega detektorja ne uporabi kot edine podlage za dokončen sklep.x
+  - **I3:** na pripravljenem primeru pregleda podatke o objavitelju, razpoložljiva pojasnila o nastanku in kontekst objave. Utemelji sklep o morebitni uporabi UI ter navede omejitve presoje. Vizualnega vtisa ali rezultata avtomatiziranega detektorja ne uporabi kot edine podlage za dokončen sklep.x
   - **I4:** pripravi kratko priporočilo, ali je vsebina primerna za podani namen, katere dele je treba popraviti in kaj ostaja nepreverjeno. Za vsebino, ki bi jo uporabil ali delil, napiše spremljajoče pojasnilo z navedbo znane uporabe UI, preverjenih virov in pomembnih omejitev.
 
 Izid je dosežen, ko udeleženec samostojno izbere in uporabi ustrezen postopek preverjanja, izvede pripadajoče korake ter svojo presojo utemelji z dokazi. Pri tem lahko uporablja pripomočke in dokumentacijo.
