@@ -12,9 +12,15 @@ Osnove kibernetske varnosti ter zaščita naprav in gesel
 
 Osnovne kibernetske grožnje (zlonamerna programska oprema, lažno predstavljanje), varno upravljanje gesel in večfaktorska avtentikacija, zaščita računov in naprav, posodabljanje programske opreme ter prvi ukrepi ob incidentu.
 
+Izobraževanje o spletni in kibernetski varnosti poudarja razumevanje pogostih groženj, posodabljanje naprav, zaščito z gesli in previdnost pri odpiranju sporočil ter povezav. Udeleženci spoznajo varnostne nastavitve, pomen zaščitne programske opreme, varnejšo uporabo brezžičnih omrežij in postopke za zmanjševanje tveganj pri vsakdanjem delu. V praktičnih nalogah pregledajo osnovne nastavitve naprave, ocenijo primer gesla in prepoznajo sumljivo zahtevo.
+
 ## 4. Ključne besede
 
-- [Dopolniti]
+- kibernetska varnost
+- upravljanje gesel
+- večfaktorska avtentikacija
+- zlonamerna programska oprema
+- varnost naprav
 
 ## 5. Ciljna skupina
 
@@ -42,7 +48,7 @@ Osnovne kibernetske grožnje (zlonamerna programska oprema, lažno predstavljanj
 
 ## 10. Potrebno predznanje
 
-[Dopolniti]
+Osnovna računalniška in digitalna pismenost.
 
 ## 11. Priporočeno trajanje
 

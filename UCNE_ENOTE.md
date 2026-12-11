@@ -60,13 +60,13 @@
 | [UE55-avtomatizacija-nc](UE/UE55-avtomatizacija-nc.md) | Avtomatizacija ponavljajočih se opravil z orodji brez kode [DRAFT] | [Avtomatizacija opravil brez kodiranja](MODULI/M20-avtomatizacija.md) |
 | [UE56-soustvarjanje](UE/UE56-soustvarjanje.md) | Osnove soustvarjanja digitalnih rešitev [DRAFT] | [Od ideje do digitalnega prototipa](MODULI/M21-prototipi.md) |
 | [UE57-prototipiranje](UE/UE57-prototipiranje.md) | Prototipiranje in vrednotenje digitalnih rešitev [DRAFT] | [Od ideje do digitalnega prototipa](MODULI/M21-prototipi.md) |
-| [UE58-programiranje](UE/UE58-programiranje.md) | Osnove programiranja in algoritmičnega razmišljanja [DRAFT] | [Osnove programiranja](MODULI/M22-programiranje.md) |
-| [UE59-razumevanje-kode](UE/UE59-razumevanje-kode.md) | Razumevanje delovanja programske kode in spletnih aplikacij [DRAFT] | [Osnove programiranja](MODULI/M22-programiranje.md) |
+| [UE58-programiranje](UE/UE58-programiranje.md) | Osnove programiranja in algoritmičnega razmišljanja [DONE] | [Osnove programiranja](MODULI/M22-programiranje.md) |
+| [UE59-razumevanje-kode](UE/UE59-razumevanje-kode.md) | Razumevanje delovanja programske kode in spletnih aplikacij [DONE] | [Osnove programiranja](MODULI/M22-programiranje.md) |
 | [UE60-crm-erp](UE/UE60-crm-erp.md) | Uporaba domenskih poslovnih sistemov (CRM, ERP, orodja za upravljanje znanja) [DRAFT] | [Domenski informacijski sistemi in orodja](MODULI/M23-domenski-sistemi.md) |
 | [UE61-baze-sql](UE/UE61-baze-sql.md) | Osnove podatkovnih baz in SQL [DRAFT] | [Domenski informacijski sistemi in orodja](MODULI/M23-domenski-sistemi.md) |
 | [UE62-cad-3d](UE/UE62-cad-3d.md) | Osnove CAD in 3D-modeliranja [DRAFT] | [Domenski informacijski sistemi in orodja](MODULI/M23-domenski-sistemi.md) |
 | [UE63-gis](UE/UE63-gis.md) | Delo s prostorskimi podatki (GIS) [DRAFT] | [Domenski informacijski sistemi in orodja](MODULI/M23-domenski-sistemi.md) |
-| [UE64-omrezja](UE/UE64-omrezja.md) | Osnove računalniških omrežij [DRAFT] | [Sodobna digitalna infrastruktura: oblak, sistemi in omrežja](MODULI/M24-infrastruktura.md) |
+| [UE64-omrezja](UE/UE64-omrezja.md) | Osnove računalniških omrežij [DONE] | [Sodobna digitalna infrastruktura: oblak, sistemi in omrežja](MODULI/M24-infrastruktura.md) |
 | [UE65-oblak-ponudniki](UE/UE65-oblak-ponudniki.md) | Oblačne storitve in izbira ponudnika [DRAFT] | [Sodobna digitalna infrastruktura: oblak, sistemi in omrežja](MODULI/M24-infrastruktura.md) |
 | [UE66-upravljanje-licenc](UE/UE66-upravljanje-licenc.md) | Upravljanje uporabnikov, naprav in licenc v organizaciji [DRAFT] | [Sodobna digitalna infrastruktura: oblak, sistemi in omrežja](MODULI/M24-infrastruktura.md) |
 
