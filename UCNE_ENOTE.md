@@ -40,7 +40,7 @@
 | [UE35-analiza-preglednic](UE/UE35-analiza-preglednic.md) | Napredna analiza podatkov s preglednicami [DRAFT] | [Priprava in analiza podatkov s preglednicami](MODULI/M12-preglednice.md) |
 | [UE36-bi-analitika](UE/UE36-bi-analitika.md) | Analiza in vizualizacija podatkov s poslovnointeligentnimi orodji [DRAFT] | [Vizualizacija podatkov in poslovno poročanje](MODULI/M13-vizualizacija.md) |
 | [UE37-poslovna-porocila](UE/UE37-poslovna-porocila.md) | Branje in interpretacija poslovnih poročil [DRAFT] | [Vizualizacija podatkov in poslovno poročanje](MODULI/M13-vizualizacija.md) |
-| [UE38-varnost-osnove](UE/UE38-varnost-osnove.md) | Osnove kibernetske varnosti ter zaščita naprav in gesel [DRAFT] | [Varovanje naprav, računov in dostopov](MODULI/M14-zascita.md) |
+| [UE38-varnost-osnove](UE/UE38-varnost-osnove.md) | Osnove kibernetske varnosti ter zaščita naprav in gesel [DONE] | [Varovanje naprav, računov in dostopov](MODULI/M14-zascita.md) |
 | [UE39-varnost-napredno](UE/UE39-varnost-napredno.md) | Napredna kibernetska varnost [DRAFT] | [Varovanje naprav, računov in dostopov](MODULI/M14-zascita.md) |
 | [UE40-varnostne-kopije](UE/UE40-varnostne-kopije.md) | Varnostne kopije in obnovitev podatkov [DRAFT] | [Varovanje naprav, računov in dostopov](MODULI/M14-zascita.md) |
 | [UE41-poslovna-varnost](UE/UE41-poslovna-varnost.md) | Varovanje podatkov in sistemov v poslovnem okolju [DRAFT] | [Varovanje naprav, računov in dostopov](MODULI/M14-zascita.md) |
