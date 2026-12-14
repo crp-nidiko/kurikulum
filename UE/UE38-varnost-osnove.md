@@ -24,7 +24,7 @@ Izobraževanje o spletni in kibernetski varnosti poudarja razumevanje pogostih g
 
 ## 5. Ciljna skupina
 
-[Dopolniti]
+Začetniki in odrasli, ki želijo pridobiti temeljna znanja iz področja kibernetske varnosti.
 
 ## 6. Učni izidi
 
