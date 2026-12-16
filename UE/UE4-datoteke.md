@@ -1,4 +1,4 @@
-# Upravljanje datotek, map ter lokalno in oblačno shranjevanje [DONE]
+# Upravljanje datotek, map ter lokalno in oblačno shranjevanje
 
 ## 1. ID UE
 

@@ -1,4 +1,4 @@
-# Osnove programiranja in algoritmičnega razmišljanja [DONE]
+# Osnove programiranja in algoritmičnega razmišljanja
 
 ## 1. ID UE
 

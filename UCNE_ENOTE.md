@@ -43,7 +43,7 @@
 | [UE38-varnost-osnove](UE/UE38-varnost-osnove.md) | Osnove kibernetske varnosti ter zaščita naprav in gesel [DONE] | [Varovanje naprav, računov in dostopov](MODULI/M14-zascita.md) |
 | [UE39-varnost-napredno](UE/UE39-varnost-napredno.md) | Napredna kibernetska varnost [DONE] | [Varovanje naprav, računov in dostopov](MODULI/M14-zascita.md) |
 | [UE40-varnostne-kopije](UE/UE40-varnostne-kopije.md) | Varnostne kopije in obnovitev podatkov [DONE] | [Varovanje naprav, računov in dostopov](MODULI/M14-zascita.md) |
-| [UE41-poslovna-varnost](UE/UE41-poslovna-varnost.md) | Varovanje podatkov in sistemov v poslovnem okolju [DRAFT] | [Varovanje naprav, računov in dostopov](MODULI/M14-zascita.md) |
+| [UE41-poslovna-varnost](UE/UE41-poslovna-varnost.md) | Varovanje podatkov in sistemov v poslovnem okolju [DONE] | [Varovanje naprav, računov in dostopov](MODULI/M14-zascita.md) |
 | [UE42-spletne-prevare](UE/UE42-spletne-prevare.md) | Prepoznavanje spletnih prevar, ribarjenja in socialnega inženiringa [DRAFT] | [Spletne grožnje, prevare in digitalna zasebnost](MODULI/M15-spletna-varnost.md) |
 | [UE43-gdpr](UE/UE43-gdpr.md) | Zasebnost in varstvo osebnih podatkov (GDPR v praksi) [DRAFT] | [Spletne grožnje, prevare in digitalna zasebnost](MODULI/M15-spletna-varnost.md) |
 | [UE44-digitalni-stres](UE/UE44-digitalni-stres.md) | Digitalna blaginja, ergonomija in obvladovanje digitalnega stresa [DRAFT] | [Digitalna blaginja, ergonomija in trajnostna raba tehnologije](MODULI/M16-digitalna-blaginja.md) |

@@ -1,4 +1,4 @@
-# Napredna kibernetska varnost [DONE]
+# Napredna kibernetska varnost
 
 ## 1. ID UE
 

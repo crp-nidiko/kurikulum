@@ -1,4 +1,4 @@
-# Osnove kibernetske varnosti ter zaščita naprav in gesel [DONE]
+# Osnove kibernetske varnosti ter zaščita naprav in gesel
 
 ## 1. ID UE
 

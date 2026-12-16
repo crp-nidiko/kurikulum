@@ -1,4 +1,4 @@
-# Digitalno poslovanje, e-identifikacija in elektronski podpis [DONE]
+# Digitalno poslovanje, e-identifikacija in elektronski podpis
 
 ## 1. ID UE
 

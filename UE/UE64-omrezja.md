@@ -1,4 +1,4 @@
-# Osnove računalniških omrežij [DONE]
+# Osnove računalniških omrežij
 
 ## 1. ID UE
 
