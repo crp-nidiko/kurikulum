@@ -1,4 +1,4 @@
-# Digitalno državljanstvo in sodelovanje v digitalni družbi [DRAFT]
+# Digitalno državljanstvo in sodelovanje v digitalni družbi
 
 ## 1. ID UE
 

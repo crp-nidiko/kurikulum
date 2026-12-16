@@ -1,4 +1,4 @@
-# Kritična presoja vsebin, ustvarjenih z umetno inteligenco [DONE]
+# Kritična presoja vsebin, ustvarjenih z umetno inteligenco
 
 ## 1. ID UE
 

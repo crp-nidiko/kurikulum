@@ -1,4 +1,4 @@
-# Učinkovita uporaba pametnega telefona in mobilnih aplikacij [IN PROGRESS]
+# Učinkovita uporaba pametnega telefona in mobilnih aplikacij
 
 ## 1. ID UE
 
