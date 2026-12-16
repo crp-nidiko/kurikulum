@@ -15,13 +15,13 @@
 | [UE10-e-identiteta](UE/UE10-e-identiteta.md) | Digitalno poslovanje, e-identifikacija in elektronski podpis | [Digitalna identiteta, javne storitve in e-poslovanje](MODULI/M3-e-storitve.md) |
 | [UE11-spletni-nakupi](UE/UE11-spletni-nakupi.md) | Varno spletno nakupovanje, digitalna plačila in upravljanje naročnin | [Digitalna identiteta, javne storitve in e-poslovanje](MODULI/M3-e-storitve.md) |
 | [UE12-e-posta](UE/UE12-e-posta.md) | Poslovno komuniciranje z e-pošto in neposrednimi sporočili | [Orodja za digitalno sporazumevanje in spletne sestanke](MODULI/M4-sporazumevanje.md) |
-| [UE13-spletni-sestanki](UE/UE13-spletni-sestanki.md) | Načrtovanje in vodenje spletnih sestankov ter videokonferenc [IN PROGRESS] | [Orodja za digitalno sporazumevanje in spletne sestanke](MODULI/M4-sporazumevanje.md) |
-| [UE14-oblacno-delo](UE/UE14-oblacno-delo.md) | Osnove uporabe oblačnih storitev in skupnega dela [IN PROGRESS] | [Sodelovalno delo in skupna raba vsebin](MODULI/M5-sodelovanje.md) |
-| [UE15-sodelovanje-oblak](UE/UE15-sodelovanje-oblak.md) | Napredno sodelovanje in sočasno urejanje vsebin v oblaku [IN PROGRESS] | [Sodelovalno delo in skupna raba vsebin](MODULI/M5-sodelovanje.md) |
-| [UE16-organizacija-dela](UE/UE16-organizacija-dela.md) | Digitalna organizacija dela, upravljanje nalog in projektno vodenje [IN PROGRESS] | [Sodelovalno delo in skupna raba vsebin](MODULI/M5-sodelovanje.md) |
-| [UE17-spletni-bonton](UE/UE17-spletni-bonton.md) | Spletno vedenje, bonton in preprečevanje spletnega nasilja [IN PROGRESS] | [Družbena omrežja, spletno vedenje in digitalna etika](MODULI/M6-spletna-etika.md) |
-| [UE18-spletni-ugled](UE/UE18-spletni-ugled.md) | Upravljanje digitalne identitete in spletnega ugleda [IN PROGRESS] | [Družbena omrežja, spletno vedenje in digitalna etika](MODULI/M6-spletna-etika.md) |
-| [UE19-digitalna-etika](UE/UE19-digitalna-etika.md) | Digitalna etika in odgovorna uporaba tehnologije [IN PROGRESS] | [Družbena omrežja, spletno vedenje in digitalna etika](MODULI/M6-spletna-etika.md) |
+| [UE13-spletni-sestanki](UE/UE13-spletni-sestanki.md) | Načrtovanje in vodenje spletnih sestankov ter videokonferenc | [Orodja za digitalno sporazumevanje in spletne sestanke](MODULI/M4-sporazumevanje.md) |
+| [UE14-oblacno-delo](UE/UE14-oblacno-delo.md) | Osnove uporabe oblačnih storitev in skupnega dela | [Sodelovalno delo in skupna raba vsebin](MODULI/M5-sodelovanje.md) |
+| [UE15-sodelovanje-oblak](UE/UE15-sodelovanje-oblak.md) | Napredno sodelovanje in sočasno urejanje vsebin v oblaku | [Sodelovalno delo in skupna raba vsebin](MODULI/M5-sodelovanje.md) |
+| [UE16-organizacija-dela](UE/UE16-organizacija-dela.md) | Digitalna organizacija dela, upravljanje nalog in projektno vodenje | [Sodelovalno delo in skupna raba vsebin](MODULI/M5-sodelovanje.md) |
+| [UE17-spletni-bonton](UE/UE17-spletni-bonton.md) | Spletno vedenje, bonton in preprečevanje spletnega nasilja | [Družbena omrežja, spletno vedenje in digitalna etika](MODULI/M6-spletna-etika.md) |
+| [UE18-spletni-ugled](UE/UE18-spletni-ugled.md) | Upravljanje digitalne identitete in spletnega ugleda | [Družbena omrežja, spletno vedenje in digitalna etika](MODULI/M6-spletna-etika.md) |
+| [UE19-digitalna-etika](UE/UE19-digitalna-etika.md) | Digitalna etika in odgovorna uporaba tehnologije | [Družbena omrežja, spletno vedenje in digitalna etika](MODULI/M6-spletna-etika.md) |
 | [UE20-marketing-osnove](UE/UE20-marketing-osnove.md) | Osnove digitalnega marketinga in promocijskih kanalov [DRAFT] | [Osnove digitalnega marketinga in spletne promocije](MODULI/M7-marketing.md) |
 | [UE21-marketing-vsebine](UE/UE21-marketing-vsebine.md) | Priprava digitalnih marketinških vsebin in vodenje profilov [DRAFT] | [Osnove digitalnega marketinga in spletne promocije](MODULI/M7-marketing.md) |
 | [UE22-besedila-osnove](UE/UE22-besedila-osnove.md) | Osnove urejanja besedilnih dokumentov [DRAFT] | [Uporaba pisarniških orodij](MODULI/M8-pisarniska.md) |
