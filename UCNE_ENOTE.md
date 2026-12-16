@@ -14,7 +14,7 @@
 | [UE9-javne-storitve](UE/UE9-javne-storitve.md) | Uporaba digitalnih javnih storitev | [Digitalna identiteta, javne storitve in e-poslovanje](MODULI/M3-e-storitve.md) |
 | [UE10-e-identiteta](UE/UE10-e-identiteta.md) | Digitalno poslovanje, e-identifikacija in elektronski podpis | [Digitalna identiteta, javne storitve in e-poslovanje](MODULI/M3-e-storitve.md) |
 | [UE11-spletni-nakupi](UE/UE11-spletni-nakupi.md) | Varno spletno nakupovanje, digitalna plačila in upravljanje naročnin | [Digitalna identiteta, javne storitve in e-poslovanje](MODULI/M3-e-storitve.md) |
-| [UE12-e-posta](UE/UE12-e-posta.md) | Poslovno komuniciranje z e-pošto in neposrednimi sporočili [IN PROGRESS] | [Orodja za digitalno sporazumevanje in spletne sestanke](MODULI/M4-sporazumevanje.md) |
+| [UE12-e-posta](UE/UE12-e-posta.md) | Poslovno komuniciranje z e-pošto in neposrednimi sporočili | [Orodja za digitalno sporazumevanje in spletne sestanke](MODULI/M4-sporazumevanje.md) |
 | [UE13-spletni-sestanki](UE/UE13-spletni-sestanki.md) | Načrtovanje in vodenje spletnih sestankov ter videokonferenc [IN PROGRESS] | [Orodja za digitalno sporazumevanje in spletne sestanke](MODULI/M4-sporazumevanje.md) |
 | [UE14-oblacno-delo](UE/UE14-oblacno-delo.md) | Osnove uporabe oblačnih storitev in skupnega dela [IN PROGRESS] | [Sodelovalno delo in skupna raba vsebin](MODULI/M5-sodelovanje.md) |
 | [UE15-sodelovanje-oblak](UE/UE15-sodelovanje-oblak.md) | Napredno sodelovanje in sočasno urejanje vsebin v oblaku [IN PROGRESS] | [Sodelovalno delo in skupna raba vsebin](MODULI/M5-sodelovanje.md) |
