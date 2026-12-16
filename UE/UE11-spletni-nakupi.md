@@ -1,4 +1,4 @@
-# Varno spletno nakupovanje, digitalna plačila in upravljanje naročnin [DONE]
+# Varno spletno nakupovanje, digitalna plačila in upravljanje naročnin
 
 ## 1. ID UE
 

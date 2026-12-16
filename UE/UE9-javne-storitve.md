@@ -1,4 +1,4 @@
-# Uporaba digitalnih javnih storitev [DRAFT]
+# Uporaba digitalnih javnih storitev
 
 ## 1. ID UE
 

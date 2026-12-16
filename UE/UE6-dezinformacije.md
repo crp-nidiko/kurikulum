@@ -1,4 +1,4 @@
-# Kritično vrednotenje spletnih informacij in dezinformacij [DONE]
+# Kritično vrednotenje spletnih informacij in dezinformacij
 
 ## 1. ID UE
 
