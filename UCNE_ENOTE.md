@@ -24,8 +24,8 @@
 | [UE19-digitalna-etika](UE/UE19-digitalna-etika.md) | Digitalna etika in odgovorna uporaba tehnologije | [Družbena omrežja, spletno vedenje in digitalna etika](MODULI/M6-spletna-etika.md) |
 | [UE20-marketing-osnove](UE/UE20-marketing-osnove.md) | Osnove digitalnega marketinga in promocijskih kanalov [DRAFT] | [Osnove digitalnega marketinga in spletne promocije](MODULI/M7-marketing.md) |
 | [UE21-marketing-vsebine](UE/UE21-marketing-vsebine.md) | Priprava digitalnih marketinških vsebin in vodenje profilov [DRAFT] | [Osnove digitalnega marketinga in spletne promocije](MODULI/M7-marketing.md) |
-| [UE22-besedila-osnove](UE/UE22-besedila-osnove.md) | Osnove urejanja besedilnih dokumentov [DRAFT] | [Uporaba pisarniških orodij](MODULI/M8-pisarniska.md) |
-| [UE23-besedila-napredno](UE/UE23-besedila-napredno.md) | Napredno urejanje besedilnih dokumentov [DRAFT] | [Uporaba pisarniških orodij](MODULI/M8-pisarniska.md) |
+| [UE22-besedila-osnove](UE/UE22-besedila-osnove.md) | Osnove urejanja besedilnih dokumentov | [Uporaba pisarniških orodij](MODULI/M8-pisarniska.md) |
+| [UE23-besedila-napredno](UE/UE23-besedila-napredno.md) | Napredno urejanje besedilnih dokumentov | [Uporaba pisarniških orodij](MODULI/M8-pisarniska.md) |
 | [UE24-preglednice-osnove](UE/UE24-preglednice-osnove.md) | Osnove uporabe elektronskih preglednic [DRAFT] | [Uporaba pisarniških orodij](MODULI/M8-pisarniska.md) |
 | [UE25-preglednice-plus](UE/UE25-preglednice-plus.md) | Napredna uporaba elektronskih preglednic [DRAFT] | [Uporaba pisarniških orodij](MODULI/M8-pisarniska.md) |
 | [UE26-predstavitve](UE/UE26-predstavitve.md) | Načrtovanje in izdelava digitalnih predstavitev [DRAFT] | [Uporaba pisarniških orodij](MODULI/M8-pisarniska.md) |
