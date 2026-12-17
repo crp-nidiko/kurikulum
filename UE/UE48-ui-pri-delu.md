@@ -1,4 +1,4 @@
-# Uporaba umetne inteligence v delovnem okolju [DRAFT]
+# Uporaba umetne inteligence v delovnem okolju [IN PROGRESS]
 
 ## 1. ID UE
 

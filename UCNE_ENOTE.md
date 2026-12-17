@@ -50,7 +50,7 @@
 | [UE45-e-odpadki](UE/UE45-e-odpadki.md) | Trajnostna uporaba tehnologije in ravnanje z e-odpadki [DRAFT] | [Digitalna blaginja, ergonomija in trajnostna raba tehnologije](MODULI/M16-digitalna-blaginja.md) |
 | [UE46-uvod-ui](UE/UE46-uvod-ui.md) | Osnove umetne inteligence in generativnih modelov [DRAFT] | [Osnove in praktična uporaba umetne inteligence](MODULI/M17-uvod-ui.md) |
 | [UE47-asistenti-ui](UE/UE47-asistenti-ui.md) | Praktična uporaba asistentov umetne inteligence v vsakdanjem delu [DRAFT] | [Osnove in praktična uporaba umetne inteligence](MODULI/M17-uvod-ui.md) |
-| [UE48-ui-pri-delu](UE/UE48-ui-pri-delu.md) | Uporaba umetne inteligence v delovnem okolju [DRAFT] | [Osnove in praktična uporaba umetne inteligence](MODULI/M17-uvod-ui.md) |
+| [UE48-ui-pri-delu](UE/UE48-ui-pri-delu.md) | Uporaba umetne inteligence v delovnem okolju [IN PROGRESS] | [Osnove in praktična uporaba umetne inteligence](MODULI/M17-uvod-ui.md) |
 | [UE49-pozivi-napredno](UE/UE49-pozivi-napredno.md) | Napredno oblikovanje pozivov za specifične poslovne naloge [DRAFT] | [Oblikovanje pozivov in varno delo z orodji UI](MODULI/M18-pozivi-ui.md) |
 | [UE50-varna-ui](UE/UE50-varna-ui.md) | Varna, etična in kritična uporaba rezultatov UI pri delu [DRAFT] | [Oblikovanje pozivov in varno delo z orodji UI](MODULI/M18-pozivi-ui.md) |
 | [UE51-odprava-napak](UE/UE51-odprava-napak.md) | Samostojno reševanje vsakodnevnih tehničnih težav in napak [DRAFT] | [Reševanje tehničnih težav in izbira orodij](MODULI/M19-tehnicne-tezave.md) |
