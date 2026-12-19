@@ -1,4 +1,4 @@
-# Napredno urejanje besedilnih dokumentov [DRAFT]
+# Napredno urejanje besedilnih dokumentov
 
 ## 1. ID UE
 
@@ -30,14 +30,14 @@ Odrasli, ki že samostojno urejajo preproste besedilne dokumente in želijo znan
 
 Udeleženec po zaključku učne enote samostojno:
 
-- **I1:** Načrtuje hierarhično strukturo daljšega dokumenta in jo uredi z naslovi ter orisnim pogledom.
+- **I1:** Načrtuje hierarhično strukturo daljšega dokumenta, jo vzpostavi z ustreznimi ravnmi naslovov ter uporablja orodja za pregledovanje in navigacijo po strukturi dokumenta.
 - **I2:** Uporabi, ustvari in spremeni sloge ter z njimi zagotovi enotno oblikovanje dokumenta.
 - **I3:** Nastavi večnivojsko številčenje naslovov in ga poveže z ustreznimi slogi.
 - **I4:** Uporabi prelome strani in odsekov ter nastavi različne glave, noge, usmerjenosti strani in številčenje.
 - **I5:** Ustvari in posodobi samodejno kazalo vsebine ter kazalo slik oziroma tabel.
 - **I6:** Vstavi napise, navzkrižne sklice, sprotne in končne opombe ter posodobi povezana polja.
 - **I7:** Pripravi in uporabi predlogo za ponavljajoče se dokumente.
-- **I8:** Pregleda dokument s komentarji in sledenjem spremembam ter spremembe sprejme ali zavrne.
+- **I8:** Sodeluje pri pregledovanju in urejanju dokumenta z dodajanjem komentarjev, odgovarjanjem nanje in uporabo sledenja spremembam ter predlagane spremembe sprejme ali zavrne.
 - **I9:** Izvede serijsko spajanje dokumenta z virom podatkov za pripravo personaliziranih dopisov.
 - **I10:** Preveri skladnost oblikovanja, pravilnost številčenja, kazal in sklicev ter pripravi končno različico za deljenje, izvoz v PDF in tiskanje.
 
@@ -47,8 +47,8 @@ Udeleženec po zaključku učne enote samostojno:
 | --- | --- | --- | --- | --- |
 | I1–I10 | Interni okvir kompetenc | INT-03 | Ustvarjanje in uporaba digitalnih vsebin | napredna |
 | I8 | Interni okvir kompetenc | INT-02 | Digitalna komunikacija in sodelovanje | napredna |
-| I1–I5, I7, I10 | DigComp 3.0 | DC3-3.1 | Razvijanje vsebin | napredna |
-| I6–I9 | DigComp 3.0 | DC3-3.2 | Integracija in ponovna razdelava | napredna |
+| I1–I7, I9, I10 | DigComp 3.0 | DC3-3.1 | Razvijanje vsebin | napredna |
+| I7–I9 | DigComp 3.0 | DC3-3.2 | Integracija in ponovna razdelava | napredna |
 | I8 | DigComp 3.0 | DC3-2.4 | Sodelovanje | napredna |
 
 ## 8. Metode poučevanja
@@ -67,7 +67,7 @@ Znanje na ravni učne enote »Osnove urejanja besedilnih dokumentov«: samostoje
 
 ## 11. Priporočeno trajanje
 
-24 pedagoških ur po 45 minut, na primer 8 srečanj po 3 ure, vključno z utrjevanjem in zaključnim praktičnim preverjanjem.
+27–30 pedagoških ur po 45 minut, na primer 9–10 srečanj po 3 ure, vključno z utrjevanjem in zaključnim praktičnim preverjanjem.
 
 ## 12. Metode preverjanja znanja
 

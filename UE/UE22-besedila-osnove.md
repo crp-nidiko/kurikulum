@@ -1,4 +1,4 @@
-# Osnove urejanja besedilnih dokumentov [DRAFT]
+# Osnove urejanja besedilnih dokumentov
 
 ## 1. ID UE
 
@@ -10,7 +10,8 @@ Osnove urejanja besedilnih dokumentov
 
 ## 3. Opis
 
-Ustvarjanje in oblikovanje dokumentov, vstavljanje tabel in slik, shranjevanje ter deljenje preprostih besedil. Učna enota udeležence usposobi za ustvarjanje, urejanje in oblikovanje preprostih besedilnih dokumentov za osebne in delovne potrebe. Vključuje vnos in popravljanje besedila, oblikovanje pisave in odstavkov, uporabo seznamov, vstavljanje in osnovno oblikovanje tabel in slik ter pripravo dokumenta za tiskanje. Udeleženci se naučijo dokumente smiselno poimenovati, shraniti v ustrezni obliki in deliti z drugimi z ustreznimi dovoljenji.
+Ustvarjanje in oblikovanje dokumentov, vstavljanje tabel in slik, shranjevanje ter deljenje preprostih besedil. 
+Učna enota udeležence usposobi za ustvarjanje, urejanje in oblikovanje preprostih besedilnih dokumentov za osebne in delovne potrebe. Vključuje vnos in popravljanje besedila, oblikovanje pisave in odstavkov, uporabo seznamov, vstavljanje in osnovno oblikovanje tabel in slik ter pripravo dokumenta za tiskanje. Udeleženci se naučijo dokumente smiselno poimenovati, shraniti v ustrezni obliki in deliti z drugimi z ustreznimi dovoljenji.
 
 ## 4. Ključne besede
 
@@ -29,13 +30,13 @@ Odrasli z osnovnim znanjem uporabe računalnika, ki potrebujejo začetno znanje 
 Udeleženec po zaključku učne enote samostojno:
 
 - **I1:** Ustvari nov besedilni dokument ter odpre in dopolni obstoječega.
-- **I2:** Vnese in popravi besedilo ter uporabi označevanje, kopiranje, premikanje, iskanje in zamenjavo besedila.
-- **I3:** Oblikuje pisavo in odstavke (velikost in poudarke pisave, poravnavo, zamike ter razmike).
-- **I4:** Ustvari označen in oštevilčen seznam ter nastavi osnovno postavitev strani.
+- **I2:** Vnese in popravi besedilo ter uporabi označevanje, kopiranje, premikanje, iskanje in zamenjavo besedila ter razveljavitev in ponovitev dejanj.
+- **I3:** Oblikuje pisavo in odstavke (vrsto, barvo, velikost in poudarke pisave, poravnavo, zamike ter razmike).
+- **I4:** Ustvari označen in oštevilčen seznam ter nastavi osnovno postavitev strani (velikost, usmerjenost in robove strani).
 - **I5:** Vstavi preprosto tabelo, vnese podatke in prilagodi njeno osnovno oblikovanje.
 - **I6:** Vstavi sliko, spremeni njeno velikost brez popačenja ter uredi postavitev ob besedilu.
-- **I7:** Preveri črkovanje in predogled dokumenta ter ga pripravi za tiskanje.
-- **I8:** Dokument smiselno poimenuje, shrani v izbrano mapo v obliki za nadaljnje urejanje in izvozi v PDF.
+- **I7:** Vključi nastavitve jezika, preveri črkovanje in predogled dokumenta ter ga pripravi za tiskanje.
+- **I8:** Dokument smiselno poimenuje, shrani v izbrano mapo v obliki za nadaljnje urejanje, shrani kopijo dokumenta pod drugim imenom ter dokument izvozi v PDF.
 - **I9:** Dokument pošlje kot priponko ali deli s povezavo ter izbere ustrezno dovoljenje za ogled ali urejanje.
 
 ## 7. Kompetence
@@ -46,7 +47,7 @@ Udeleženec po zaključku učne enote samostojno:
 | I8 | Interni okvir kompetenc | INT-01 | Informacijska, podatkovna in digitalna pismenost | osnovna |
 | I9 | Interni okvir kompetenc | INT-02 | Digitalna komunikacija in sodelovanje | osnovna |
 | I9 | Interni okvir kompetenc | INT-06 | Kibernetska in informacijska varnost | osnovna |
-| I1–I5, I7, I8 | DigComp 3.0 | DC3-3.1 | Razvijanje vsebin | osnovna |
+| I1–I6 | DigComp 3.0 | DC3-3.1 | Razvijanje vsebin | osnovna |
 | I6 | DigComp 3.0 | DC3-3.2 | Integracija in ponovna razdelava | osnovna |
 | I8 | DigComp 3.0 | DC3-1.3 | Upravljanje | osnovna |
 | I9 | DigComp 3.0 | DC3-2.2 | Deljenje | osnovna |
